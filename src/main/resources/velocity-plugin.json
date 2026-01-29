@@ -1,0 +1,9 @@
+{
+  "id": "velsko",
+  "name": "velsko",
+  "version": "1.0-SNAPSHOT",
+  "description": "",
+  "url": "https://y.at",
+  "authors": ["couleur"],
+  "main": "cx.ctt.skm.Velsko"
+}
